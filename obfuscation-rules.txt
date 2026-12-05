@@ -1,0 +1,7 @@
+-enable-property-obfuscation
+-enable-toplevel-obfuscation
+-enable-filename-obfuscation
+-enable-export-obfuscation
+
+# 保留 '../../../../../..' 目录结构
+-keep-file-name
