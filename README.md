@@ -2,7 +2,8 @@
 
 # 云析 · YunX — HarmonyOS NEXT 版
 
-把 Kotlin 版 [YunX（云析）](https://github.com/CYQawa/YunX) 的**下载内核**移植到 HarmonyOS NEXT（Stage 模型 / ArkTS）。核心目标：
+
+把 Kotlin 版 [YunX（云析）](https://github.com/CYQawa/YunX) 的**下载内核**移植到 HarmonyOS NEXT（Stage 模型 / ArkTS）。（未完工）核心目标：
 
 1. **后台长时间高速下载**：非托管 Range 分片并发 + 断点续传 + `DATA_TRANSFER` 长时任务保活，切后台/锁屏后持续下载不被冻结、不被省电限速。
 2. **实况窗显示**：LiveView Kit 进度胶囊/卡片 + 系统实况通知双通道，状态栏胶囊、通知中心、锁屏实时显示进度与速度。
@@ -131,8 +132,8 @@ yunx-harmony/
 - **文件打开**：下载完成的卡片提供「打开」按钮，调用系统 viewData 能力；无匹配应用时由系统提示。
 - **通知/实况窗点击**：点击长时任务通知或实况窗胶囊会直达下载页（通过 wantAgent 携带 `nav=downloads`）。
 
-## 五、tips
+## 五、tips～
 
-1,如果yunx原项目开发团队认为此项目冒犯到时，此项目会删除
-反馈邮箱：qwwr_123456@petalmail.com
-2,(感谢gpl5.3和hy,让一个高中生体验到开发的乐趣)
+1，反馈邮箱：qwwr_123456@petalmail.com
+2,感谢GPL5.3和hy4，让一个高中生体验到开发的乐趣
+3，本项目是YunX原项目的复刻，并不与原项目存在从属关系
